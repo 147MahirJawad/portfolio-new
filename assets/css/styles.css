@@ -715,6 +715,29 @@ body.nav-open .site-header {
     transform: rotate(45deg);
 }
 
+/* Recent news */
+.news-card { margin-top: clamp(24px, 3vw, 32px); padding: 24px; }
+.news-list li {
+    display: grid;
+    grid-template-columns: 92px minmax(0, 1fr);
+    gap: 16px;
+    padding: 11px 0;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.55;
+}
+.news-list li + li { border-top: 1px dashed var(--border); }
+.news-list time {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--accent);
+    padding-top: 2px;
+}
+.news-list strong { color: var(--text); font-weight: 600; }
+@media (max-width: 560px) {
+    .news-list li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+}
+
 /* Experience timeline */
 
 .timeline {
